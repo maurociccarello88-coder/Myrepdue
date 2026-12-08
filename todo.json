@@ -1,6 +1,6 @@
 {
   "offset": 200012660,
-  "last_recap": "2026-12-07",
+  "last_recap": "2026-12-08",
   "items": [
     {
       "text": "Pittura bianca per infissi",
@@ -60,7 +60,7 @@
     }
   ],
   "next_id": 55,
-  "shop_msg": 148,
-  "todo_msg": 147,
+  "shop_msg": 150,
+  "todo_msg": 149,
   "mode": "todo"
 }

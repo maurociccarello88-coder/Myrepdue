@@ -1,5 +1,5 @@
 {
-  "offset": 200012661,
+  "offset": 200012663,
   "last_recap": "2026-12-25",
   "items": [
     {
@@ -51,6 +51,16 @@
       "text": "Presa corrente e ring",
       "cat": "generale",
       "id": 54
+    },
+    {
+      "text": "Aglio",
+      "cat": "generale",
+      "id": 55
+    },
+    {
+      "text": "Latte",
+      "cat": "generale",
+      "id": 56
     }
   ],
   "shopping": [
@@ -59,7 +69,7 @@
       "text": "Pomodori"
     }
   ],
-  "next_id": 55,
+  "next_id": 57,
   "shop_msg": 175,
   "todo_msg": 174,
   "mode": "todo"
